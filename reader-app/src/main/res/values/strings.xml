@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reset">Reset</string>
+    <string name="verified_id">Verified ID</string>
+    <string name="reader_hero_description">NFC card reader</string>
+    <string name="no_credential_hint" translatable="false"></string>
+</resources>

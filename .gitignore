@@ -1,0 +1,42 @@
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+**/build/
+*.class
+
+# Android build packages and profiling output
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local Android SDK and machine configuration
+local.properties
+.android/
+
+# IDE metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Signing keys and local secrets
+*.jks
+*.keystore
+key.properties
+keystore.properties
+secrets.properties
+google-services.json
+.env
+.env.*
+!.env.example
+
+# Logs and operating-system metadata
+*.log
+.DS_Store
+Thumbs.db

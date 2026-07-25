@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NFC POC Card</string>
+    <string name="screen_role">NFC  /  HCE CARD</string>
+    <string name="card_role_hero_content_description">Contactless smart card</string>
+</resources>

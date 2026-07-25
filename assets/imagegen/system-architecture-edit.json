@@ -1,0 +1,3 @@
+{
+  "prompt": "Use case: precise-object-edit\nAsset type: README system architecture illustration\nInput images: Image 1: edit target, the generated NFC system architecture diagram\nPrimary request: remove only the extra word \"NFC\" shown inside the dark blue screen of the rightmost reader smartphone\nConstraints: change only that extra word area and restore the same clean dark blue screen texture behind it; preserve every device, arrow, icon, color, position, shadow, and all six required labels exactly; do not add any new text, logo, symbol, watermark, or object"
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="no_credential_hint">Physical UID reading is available. Debug enrollment: adb shell am start -n com.example.nfcpoc.reader/.EnrollmentActivity -a com.example.nfcpoc.reader.action.ENROLL</string>
+</resources>
